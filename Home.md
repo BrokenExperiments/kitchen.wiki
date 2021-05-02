@@ -1,1 +1,5 @@
-![](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
+![new](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
+![old](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/old.png)
+![sulakkeet](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2475.JPEG)
+![liesi](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2482.JPEG)
+![vesi](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2485.JPEG)
