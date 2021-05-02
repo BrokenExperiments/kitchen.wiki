@@ -1,17 +1,17 @@
 ![new](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
 
 1. Mikro ylös, oma uusi sähköveto sen yläpuolella olevaan kaappiin?
-2. Mikron alle uusi valaisin, sähkö mikron yläpuolella olevasta kaapista?
-3. Uusi liesituuletin. Ei ole ollut ennen. Sähkö siististi mikron ja valaisimen otosta?
+2. Mikron alle uusi valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus), sähkö mikron yläpuolella olevasta kaapista? 
+3. Uusi liesituuletin. Ei ole ollut ennen. Sähkö siististi mikron ja valaisimen otosta? [Verkkokauppa linkki](https://www.verkkokauppa.com/fi/product/50295/nxmtc/Electrolux-EFU216W-liesituuletin-valkoinen-60-cm)
 4. Vanhat pistokkeet säilytetään
 5. Vanha valaisin poistetaan
-6. Uusi integroitu uuni
-7. Uusi integroitu liesi
+6. Uusi integroitu uuni [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/39635/krvqj/Anton-Oliver-EUB170-WH-erillisuuni-valkoinen)
+7. Uusi integroitu liesi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/64737/krvjq/Anton-Oliver-I-60P-induktiotaso)
 8. Uusi astianpesukone. Ei ole ennestään. Tarvitsee sähkön ja veden
 9. Vanha valaisin pois. Tilalle pistokkeet
-10. Kaapin sisään pistokkeet. Käyttötarve musiikkisoitin ja kaapin alle uudet valot
+10. Kaapin sisään pistokkeet. Käyttötarve musiikkisoitin ja kaapin alle uudet valot. Valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus)
 11. Katkaisimiin ei muutosta, muuta kuin että niillä ei ohjata tasovaloja
-12. Jääkaapin sähköpistoke
+12. Jääkaapin sähköpistoke. Uusi jääkaappi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/33365/mftnr/Whirlpool-W5-811E-W1-Less-Frost-jaakaappipakastin-valkoinen)
 
 
 ![old](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/old.png)
