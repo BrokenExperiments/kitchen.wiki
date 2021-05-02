@@ -2,7 +2,7 @@
 
 1. Mikro ylös, oma uusi sähköveto sen yläpuolella olevaan kaappiin?
 2. Mikron alle uusi valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus), sähkö mikron yläpuolella olevasta kaapista? 
-3. Uusi liesituuletin. Ei ole ollut ennen. Sähkö siististi mikron ja valaisimen otosta? [Verkkokauppa linkki](https://www.verkkokauppa.com/fi/product/50295/nxmtc/Electrolux-EFU216W-liesituuletin-valkoinen-60-cm)
+3. Uusi liesituuletin. Ei ole ollut ennen. Sähkö siististi mikron ja valaisimen otosta? [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/50295/nxmtc/Electrolux-EFU216W-liesituuletin-valkoinen-60-cm)
 4. Vanhat pistokkeet säilytetään
 5. Vanha valaisin poistetaan
 6. Uusi integroitu uuni [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/39635/krvqj/Anton-Oliver-EUB170-WH-erillisuuni-valkoinen)
