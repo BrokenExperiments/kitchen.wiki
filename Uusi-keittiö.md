@@ -18,3 +18,4 @@
 ![sulakkeet](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2475.JPEG)
 ![liesi](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2482.JPEG)
 ![vesi](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/IMG_2485.JPEG)
+![putket](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/putket.png)
