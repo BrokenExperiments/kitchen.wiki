@@ -1,3 +1,46 @@
+Lähtötila
+- asbestikartoitus tehty
+- kaappien purku tehty
+
+Remonttisuunnitelma
+
+päivä 1
+- välitilan laattojen purku
+- lattian purku
+
+päivä 2
+- sähkömies
+    - sähkövedot/purut
+    - kohdat 5, 6, 7, 8, 9, 10
+    - vanha uuni irti
+- (seinien maalaus, ehkä)
+
+päivä 3
+- lattian asennus
+
+päivä 4
+- vesieristys
+- kaappien kasaus
+
+päivä 5
+- kaappien asennus
+- lieden asennus
+
+päivä 6
+- jääkaappipakastimen asennus
+- liesituulettimen asennus
+- välitilan muovien asennus
+
+päivä 7
+- putkimies
+    - allas
+    - hana
+    - astianpesukoneen asennus
+
+päivä 8
+- sähkömies
+    - uunin asennus
+
 ![new](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
 
 1. Mikro ylös, jatkojohdolla jääkaapin (12.) pistokkeeseen
@@ -12,6 +55,9 @@
 10. Kaapin sisään pistokkeet. Käyttötarve musiikkisoitin ja kaapin alle uudet valot. Valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus)
 11. Katkaisimiin ei muutosta, muuta kuin että niillä ei ohjata tasovaloja
 12. Jääkaapin sähköpistoke. Uusi jääkaappi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/33365/mftnr/Whirlpool-W5-811E-W1-Less-Frost-jaakaappipakastin-valkoinen)
+
+
+
 
 
 ![old](https://raw.githubusercontent.com/BrokenExperiments/kitchen/main/old.png)
