@@ -45,16 +45,16 @@ päivä 8
 
 1. Mikro ylös, jatkojohdolla jääkaapin (12.) pistokkeeseen
 2. Mikron alle uusi valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus), jatkojohdolla jääkaapin (12.) pistokkeeseen
-3. Uusi liesituuletin. Ei ole ollut ennen. Jatkojohdolla jääkaapin (12.) pistokkeeseen [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/50295/nxmtc/Electrolux-EFU216W-liesituuletin-valkoinen-60-cm)
+3. Uusi liesituuletin. Ei ole ollut ennen. Jatkojohdolla jääkaapin (12.) pistokkeeseen [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/79305/nxmvx/Electrolux-LFU316W-liesituuletin-valkoinen-60-cm)
 4. Vanhat pistokkeet säilytetään
 5. Vanha valaisin poistetaan
-6. Uusi integroitu uuni [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/39635/krvqj/Anton-Oliver-EUB170-WH-erillisuuni-valkoinen)
-7. Uusi integroitu liesi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/64737/krvjq/Anton-Oliver-I-60P-induktiotaso)
-8. Uusi astianpesukone. Ei ole ennestään. Tarvitsee sähkön ja veden
+6. Uusi integroitu uuni [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/24899/kthxg/Whirlpool-AKZ96220WH-erillisuuni-valkoinen)
+7. Uusi integroitu liesi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/66438/nrfgt/Whirlpool-WS-Q2160-NE-induktiotaso)
+8. Uusi astianpesukone. Ei ole ennestään. Tarvitsee sähkön ja veden. [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/45306/htbfd/Electrolux-ESF5545LOW-astianpesukone-valkoinen)
 9. Vanha valaisin pois. Tilalle pistokkeet
 10. Kaapin sisään pistokkeet. Käyttötarve musiikkisoitin ja kaapin alle uudet valot. Valaisin [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/28285/nrhch/Philips-Hue-LightStrips-Plus-valonauha-BT-2m-aloituspakkaus)
 11. Katkaisimiin ei muutosta, muuta kuin että niillä ei ohjata tasovaloja
-12. Jääkaapin sähköpistoke. Uusi jääkaappi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/33365/mftnr/Whirlpool-W5-811E-W1-Less-Frost-jaakaappipakastin-valkoinen)
+12. Jääkaapin sähköpistoke. Uusi jääkaappi [Verkkokauppa.comista](https://www.verkkokauppa.com/fi/product/27390/qkvvg/Bosch-KGE49AWCA-Serie-6-jaakaappipakastin-valkoinen-2m)
 
 
 
