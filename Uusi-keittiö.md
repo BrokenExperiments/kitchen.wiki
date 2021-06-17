@@ -1,45 +1,25 @@
-Lähtötila
-- asbestikartoitus tehty
-- kaappien purku tehty
+Tehty
 
-Remonttisuunnitelma
-
-päivä 1
+- asbestikartoitus
+- kaappien purku
 - välitilan laattojen purku
 - lattian purku
-
-päivä 2
-- sähkömies
-    - sähkövedot/purut
-    - kohdat 5, 6, 7, 8, 9, 10
-    - vanha uuni irti
-- (seinien maalaus, ehkä)
-
-päivä 3
+- sähkömuutokset
+- seinien maalaus
 - lattian asennus
-
-päivä 4
-- vesieristys
 - kaappien kasaus
-
-päivä 5
 - kaappien asennus
-- lieden asennus
-
-päivä 6
 - jääkaappipakastimen asennus
 - liesituulettimen asennus
-- välitilan muovien asennus
 
-päivä 7
+TODO
+- lieden asennus
+- uunin asennus
+- välitilanlevyn asennus
 - putkimies
     - allas
     - hana
     - astianpesukoneen asennus
-
-päivä 8
-- sähkömies
-    - uunin asennus
 
 ![new](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
 
