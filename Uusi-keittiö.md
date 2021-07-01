@@ -11,15 +11,14 @@ Tehty
 - kaappien asennus
 - jääkaappipakastimen asennus
 - liesituulettimen asennus
-
-TODO
 - lieden asennus
 - uunin asennus
+- allas
+- hana
+
+TODO
 - välitilanlevyn asennus
-- putkimies
-    - allas
-    - hana
-    - astianpesukoneen asennus
+- astianpesukoneen asennus
 
 ![new](https://raw.githubusercontent.com/BrokenExperiments/kitchen/68fe718f934eece1690b41fcfb0095da274955d6/new.png)
 
